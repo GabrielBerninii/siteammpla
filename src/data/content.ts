@@ -61,7 +61,10 @@ export const beforeAfterContent = {
       "Um único órgão respondendo por tudo isso",
     ],
   },
-  closing: "Não é mais um aplicativo na sua tela. É o fim de precisar de vários.",
+  closing: {
+    lead: "Não é mais um aplicativo na sua tela.",
+    accent: "É o fim de precisar de vários.",
+  },
 } as const;
 
 export type Journey = {

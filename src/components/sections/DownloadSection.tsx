@@ -16,7 +16,7 @@ export function DownloadSection() {
         <div className="driver-download">
           <p>Você dirige em Petrolina?</p>
           <h3>Baixe o Ammpla Mob — Motorista</h3>
-          <StoreBadge href={DRIVER_ANDROID_URL} hideLabel label="Baixar o AMMPLA MOB Motorista para Android" />
+          <StoreBadge href={DRIVER_ANDROID_URL} label="Baixar o AMMPLA MOB Motorista para Android" />
         </div>
       </Container>
     </section>

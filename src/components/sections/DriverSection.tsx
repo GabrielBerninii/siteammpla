@@ -39,38 +39,40 @@ export function DriverSection() {
             no ar.
           </p>
         </div>
+
+        <div
+          className="driver-visual"
+          role="img"
+          aria-label="Celular do AMMPLA MOB com carro e moto credenciados"
+        >
+          <Image
+            className="driver-phone"
+            src="/assets/app/driver-phone.png"
+            alt=""
+            width={508}
+            height={822}
+            aria-hidden="true"
+          />
+
+          <Image
+            className="driver-vehicles"
+            src="/assets/vehicles/driver-vehicles.png"
+            alt=""
+            width={1214}
+            height={1404}
+            aria-hidden="true"
+          />
+        </div>
       </Container>
 
-      <div
-        className="driver-visual"
-        role="img"
-        aria-label="Celular do AMMPLA MOB com carro e moto credenciados"
-      >
-<img
-  className="driver-wave"
-  src="/assets/illustrations/vector.svg"
-  alt=""
-  aria-hidden="true"
-/>
-
-        <Image
-          className="driver-phone"
-          src="/assets/app/driver-phone.png"
-          alt=""
-          width={508}
-          height={822}
-          aria-hidden="true"
-        />
-
-        <Image
-          className="driver-vehicles"
-          src="/assets/vehicles/driver-vehicles.png"
-          alt=""
-          width={1214}
-          height={1404}
-          aria-hidden="true"
-        />
-      </div>
+      <Image
+        className="driver-wave"
+        src="/assets/illustrations/vector.svg"
+        alt=""
+        width={1920}
+        height={309}
+        aria-hidden="true"
+      />
     </section>
   );
 }

@@ -26,7 +26,7 @@ export function ServicePoints() {
               <article className={`point-card${isOpen ? " is-open" : ""}`} key={point.title}>
                 <div className="point-heading">
                   <span className="point-icon" aria-hidden="true">
-                    <Image src="/assets/icons/location-pin.svg" alt="" width={20} height={20} />
+                    <Image src="/assets/icons/location-pin.png" alt="" width={20} height={20} />
                   </span>
                   <div>
                     <h3>{point.title}</h3>

@@ -1,3 +1,4 @@
+import Image from "next/image";
 import { Container } from "@/components/layout/Container";
 import { beforeAfterContent } from "@/data/content";
 
@@ -18,7 +19,12 @@ function ComparisonCard({
       <h3>{title}</h3>
       <ul>
         {items.map((item) => (
-          <li key={item}>{item}</li>
+          <li key={item}>
+            {variant === "after" ? (
+              <Image className="comparison-check" src="/assets/icons/check-circle.svg" alt="" width={20} height={20} aria-hidden="true" />
+            ) : null}
+            <span>{item}</span>
+          </li>
         ))}
       </ul>
     </article>
@@ -42,7 +48,10 @@ export function BeforeAfter() {
           <ComparisonCard {...beforeAfterContent.after} variant="after" />
         </div>
 
-        <p className="comparison-closing">{beforeAfterContent.closing}</p>
+        <p className="comparison-closing">
+          <span>{beforeAfterContent.closing.lead}</span>{" "}
+          <span className="comparison-closing-accent">{beforeAfterContent.closing.accent}</span>
+        </p>
       </Container>
     </section>
   );
